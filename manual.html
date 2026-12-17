@@ -1,0 +1,67 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Identidad visual y guía de marca | Soluciones TI</title>
+<style>
+:root{--negro:#0A0A0A;--verde:#00E676;--gris:#CFD8DC;--navy:#0D2C54;--panel:#111;--borde:#1e3a2c}
+body{margin:0;background:var(--negro);color:var(--gris);font-family:Inter,system-ui,Arial}
+main{max-width:1060px;margin:auto;padding:36px 18px 70px}.mono{font-family:'JetBrains Mono',Consolas,monospace;color:var(--verde)}
+h1{color:#fff;font-size:40px;line-height:1.1;margin:8px 0}h2{color:#fff;font-size:28px;margin:48px 0 14px}
+h2 .n{color:var(--verde);font-family:'JetBrains Mono',monospace;font-size:20px}p{line-height:1.7}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--borde);border-radius:16px;padding:20px}.card h3{color:var(--verde);margin:12px 0 6px}
+.logo{font-family:'JetBrains Mono',monospace;color:#fff;font-size:23px}.logo b{color:var(--verde)}
+.comp{display:flex;flex-wrap:wrap;gap:10px;text-align:center}.comp div{flex:1;min-width:100px;border:1px solid var(--borde);border-radius:16px;padding:18px 8px;background:var(--panel)}
+.comp .ic{font-size:36px;color:var(--verde)}.sw{border-radius:16px;padding:20px;min-height:96px}
+.tarjeta{background:#0d0d0d;border:1px solid var(--verde);border-radius:14px;padding:22px;box-shadow:14px 14px 0 #123524}
+.membrete{background:#fff;color:#123;border-radius:10px;padding:22px}.membrete .cab{display:flex;justify-content:space-between;border-bottom:3px solid var(--verde);padding-bottom:10px}
+.btn{display:inline-block;background:#25D366;color:#04240f;font-weight:700;padding:14px 22px;border-radius:12px;text-decoration:none}
+li{line-height:1.9}.nota{color:#9fb3c8}.ok{color:var(--verde)}.mal{color:#ff6b6b}
+</style></head><body><main>
+<p class="mono">root@soluciones-ti:~/identidad-visual — Brand Manual / v1.0 — 2026</p>
+<h1>Identidad visual y guía de marca</h1>
+<p>Este es <b style="color:var(--verde)">mi propio manual, el de Soluciones TI</b>, como ejemplo vivo de lo que recibes. Tu kit se construye con tu nombre, tu giro y tus colores. Te llevo de la mano, sin paredes de texto.</p>
+<div class="comp">
+<div><div class="ic">⌘</div><b>Logo</b></div><div><div class="ic">◐</div><b>Color</b></div>
+<div><div class="ic" style="color:#fff">Aa</div><b>Tipografía</b></div><div><div class="ic">▦</div><b>Imágenes</b></div>
+<div><div class="ic">☰</div><b>Reglas</b></div></div>
+<h2><span class="n">01</span> ¿Logo, isotipo, imagotipo o isologo?</h2>
+<div class="grid">
+<div class="card"><div class="logo">soluciones<b>_ti</b></div><h3>Logotipo</h3><p>Solo el nombre con tipografía diseñada. Se lee tu marca.</p></div>
+<div class="card"><div style="font-size:44px;color:var(--verde)">⌘</div><h3>Isotipo</h3><p>Solo el símbolo. Foto de perfil, favicon y sello.</p></div>
+<div class="card"><div class="logo"><b>⌘</b> soluciones_ti</div><h3>Imagotipo</h3><p>Símbolo y nombre juntos, pero separables.</p></div>
+<div class="card"><div class="logo">soluciones<b>@ti</b></div><h3>Isologo</h3><p>Símbolo y nombre fusionados, inseparables.</p></div></div>
+<h2><span class="n">02</span> Paleta cromática</h2>
+<div class="grid">
+<div class="sw" style="background:var(--verde);color:#04240f"><b>Terminal Green</b><br>#00E676<br>RGB 0·230·118<br>CMYK 100·0·49·10</div>
+<div class="sw" style="background:var(--navy);color:#fff"><b>Deep Navy</b><br>#0D2C54<br>RGB 13·44·84<br>Flyers / fondos</div>
+<div class="sw" style="background:var(--gris);color:#123"><b>Texto logo</b><br>#CFD8DC<br>RGB 207·216·220<br>Tarjetas / contraste</div>
+<div class="sw" style="background:#121212;border:1px solid var(--verde);color:#fff"><b>Primary Black</b><br>#0A0A0A<br>RGB 10·10·10<br>Fondo principal</div></div>
+<p class="nota">Accesibilidad: verde sobre negro AA 7.1:1. Evitar verde sobre blanco sin borde.</p>
+<h2><span class="n">03</span> Tipografía</h2>
+<div class="grid">
+<div class="card"><p class="mono" style="font-size:32px;color:#fff">Aa Bb Cc 0 1 2 @ . - _</p><h3>Primaria — logotipo</h3><p>JetBrains Mono / Fira Code — Bold 700, tracking -0.02em. Solo logo y etiquetas técnicas.</p></div>
+<div class="card"><p style="font-size:32px;color:#fff">Aa Bb Cc 123</p><h3>Secundaria — corporativa</h3><p>Inter / Sora — Regular 400, Medium 500, Semibold 600. Instalación profesional de CCTV y redes.</p></div></div>
+<h2><span class="n">04</span> Construcción y espaciado</h2>
+<div class="card"><svg viewBox="0 0 640 170" width="100%">
+<rect x="70" y="25" width="500" height="120" fill="none" stroke="#00E676" stroke-dasharray="6 6"/>
+<rect x="120" y="55" width="400" height="60" fill="none" stroke="#1e3a2c"/>
+<text x="320" y="95" text-anchor="middle" fill="#fff" font-family="monospace" font-size="34">root@<tspan fill="#00E676">soluciones-ti</tspan></text>
+<text x="320" y="20" text-anchor="middle" fill="#00E676" font-family="monospace" font-size="14">ÁREA DE RESPETO = X</text>
+<text x="320" y="165" text-anchor="middle" fill="#9fb3c8" font-size="13">X = 1 unidad · Min print: 28mm ancho · Tracking: -2%</text></svg></div>
+<h2><span class="n">05</span> Usos correctos e incorrectos</h2>
+<div class="grid">
+<div class="card"><p class="ok">✓ Correcto</p><p>Fondo oscuro, uso principal. Fondo claro con versión invertida. Contenedor navy con padding 1.2X. Siempre contraste alto y clearspace.</p></div>
+<div class="card"><p class="mal">✗ Incorrecto</p><p>No estirar, no cambiar colores, no sombras, no capturas borrosas. Siempre el archivo maestro.</p></div></div>
+<h2><span class="n">06</span> Aplicaciones</h2>
+<div class="grid">
+<div><div class="tarjeta"><div class="logo">root@<b>soluciones-ti</b></div><p>Esteban Arteaga · Soluciones TI<br>55 4495 0906 · Cuautitlán Izcalli<br><span class="mono">CCTV • TI • Cuautitlán</span></p></div><h3 style="color:var(--verde)">Tarjeta de presentación</h3><p>Frente y reverso, lista para imprenta.</p></div>
+<div><div class="membrete"><div class="cab"><b>root@soluciones-ti</b><span style="color:#567">Cotización 001</span></div><p>Estimado cliente:<br>Gracias por su confianza. Aquí va su cotización, siempre con la misma imagen profesional.</p><p style="color:#789;font-size:12px">55 4495 0906 · Cuautitlán Izcalli</p></div><h3 style="color:var(--verde)">Hoja membretada</h3><p>Plantilla editable para cotizaciones y oficios.</p></div>
+<div><div class="card" style="background:var(--navy)"><p class="mono">CCTV + WiFi</p><p style="color:#fff;font-size:22px"><b>Tu departamento de TI sin contratar personal</b></p><p>WhatsApp Business · Escanea para cotización</p></div><h3 style="color:var(--verde)">Flyer y WhatsApp</h3><p>Deep Navy + verde solo en un bloque o CTA. Títulos Inter Semibold blanco.</p></div></div>
+<h2><span class="n">07</span> Paquetes</h2>
+<div class="grid">
+<div class="card"><h3>Esencial</h3><ul><li>2 rutas de concepto</li><li>Logotipo + isotipo</li><li>Versiones color, monocromo y negativo</li><li>Paleta y tipografías</li><li>Guía breve de uso</li><li>SVG, PNG transparente y PDF</li></ul></div>
+<div class="card" style="border-color:var(--verde)"><h3>Comercial</h3><ul><li>Todo lo Esencial, 3 rutas</li><li>Manual de identidad en PDF</li><li>Tarjeta y hoja membretada</li><li>Firma de correo</li><li>Plantillas WhatsApp y redes</li></ul></div>
+<div class="card"><h3>Completa</h3><ul><li>Todo lo Comercial</li><li>Flyer y cotización con tu marca</li><li>Elementos gráficos y patrón</li><li>Tono de voz y mensajes clave</li><li>Guía en línea para tu equipo</li></ul></div></div>
+<p class="nota">Diseño con Photoshop e Illustrator, rutas exploradas con IA y refinadas en vector. Precio según alcance, 50% anticipo y 50% contra entrega. Registro IMPI: trámite legal aparte, entrego archivos en el formato requerido.</p>
+<p><a class="btn" href="https://wa.me/525544950906?text=Hola%2C%20quiero%20cotizar%20la%20identidad%20visual%20de%20mi%20negocio">Cotizar mi identidad por WhatsApp</a></p>
+<p class="mono" style="margin-top:40px">JetBrains Mono • Inter • #0A0A0A #00E676 #CFD8DC #0D2C54</p>
+</main></body></html>
