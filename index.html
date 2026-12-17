@@ -66,8 +66,11 @@ li{line-height:1.9;color:#CFD8DC}
 <p>Diseño con Photoshop e Illustrator, rutas exploradas con IA y refinadas en vector. Precio según alcance, 50% anticipo y 50% contra entrega. Registro IMPI: trámite legal aparte; entrego los archivos en el formato requerido.</p>
 <p><a class="btn" href="https://wa.me/525544950906?text=Hola%2C%20quiero%20cotizar%20la%20identidad%20visual%20de%20mi%20negocio">Cotizar mi identidad por WhatsApp</a></p>
 </section>
-<script src="app-parte1.js"></script>
-<script src="app-parte2.js"></script>
+<script>
+Promise.all([fetch('app-parte1.js').then(r=>r.text()),fetch('app-parte2.js').then(r=>r.text())])
+.then(partes=>{ (0,eval)(partes.join('')); })
+.catch(e=>{ document.getElementById('root').innerHTML='<p style="color:#00E676;font-family:monospace;padding:20px">Cargando manual… recarga la página.</p>'; });
+</script>
 <script src="enlaces.js"></script>
 </body>
 </html>
